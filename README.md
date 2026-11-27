@@ -60,15 +60,12 @@ The hybrid architecture integrates the following components:
 
 ## 📊 Supported Datasets
 
-This application supports the following datasets:
+This application supports the following dataset:
 
-- Twitter US Airline Sentiment Dataset
-  - Positive
-  - Negative
-  - Neutral
 - Stanford SST-2 Dataset
   - Positive
   - Negative
+  - Neutral
 
 ## ⚙️ Technologies Used
 
