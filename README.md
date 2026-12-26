@@ -29,6 +29,12 @@ Sentiment label and confidence
 
 The project description identifies SST-2 as the evaluation dataset. SST-2 uses positive and negative sentiment labels.
 
+## Project Achievements
+
+- Designed a hybrid NLP approach that combines transformer-based contextual representations with bidirectional sequence modeling.
+- Defined a prediction workflow for both individual text inputs and CSV batch analysis.
+- Documented the project goals and intended evaluation dataset. The repository does not include model weights or evaluation results, so no accuracy claim is made here.
+
 ## Technology
 
 - Python
