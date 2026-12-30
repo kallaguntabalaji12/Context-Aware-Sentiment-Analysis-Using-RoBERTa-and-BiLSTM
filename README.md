@@ -11,6 +11,13 @@
 
 The project combines contextual embeddings from RoBERTa with a bidirectional LSTM classifier. Its intended interface supports single-text predictions and batch predictions from a CSV file, with predicted labels and confidence scores.
 
+## Project Status
+
+- **Status:** Research and applied NLP prototype
+- **Architecture:** RoBERTa contextual embeddings + BiLSTM classifier
+- **Interface:** Streamlit single-text and batch workflows
+- **Current focus:** Reproducible setup, model evaluation, and deployment documentation
+
 ## Model Flow
 
 ```text
