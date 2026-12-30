@@ -1,170 +1,62 @@
-# 💬 Context-Aware Sentiment Analysis Using RoBERTa and BiLSTM
+# Context-Aware Sentiment Analysis with RoBERTa and BiLSTM
 
-<div align="center">
+> A hybrid NLP project concept for classifying text sentiment with contextual language representations and sequence modeling.
 
-<img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python 3.10+" />
-<img src="https://img.shields.io/badge/PyTorch-2.x-orange.svg" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Transformers-HuggingFace-yellow.svg" alt="Hugging Face Transformers" />
-<img src="https://img.shields.io/badge/Streamlit-App-ff4b4b.svg" alt="Streamlit" />
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?logo=huggingface&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Interface-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
-</div>
+## Overview
 
-A context-aware sentiment analysis system that combines the power of RoBERTa for deep contextual embeddings and BiLSTM for sequential learning. This project is designed to detect sentiment in text with higher accuracy by capturing both semantic context and word-order dependencies.
+The project combines contextual embeddings from RoBERTa with a bidirectional LSTM classifier. Its intended interface supports single-text predictions and batch predictions from a CSV file, with predicted labels and confidence scores.
 
-## 🌟 Overview
+## Model Flow
 
-This project presents a hybrid deep learning approach for sentiment analysis using:
+```text
+Input text
+    |
+RoBERTa tokenizer and encoder
+    |
+Contextual token representations
+    |
+BiLSTM sequence layer
+    |
+Classification layer
+    |
+Sentiment label and confidence
+```
 
-- RoBERTa for contextualized text representation
-- BiLSTM for learning forward and backward dependencies
-- Streamlit for an interactive web interface
-- Support for single-text and batch prediction
+The project description identifies SST-2 as the evaluation dataset. SST-2 uses positive and negative sentiment labels.
 
-The system is suitable for NLP tasks such as:
+## Project Achievements
 
-- customer review analysis
-- social media sentiment classification
-- feedback mining
-- opinion analysis in conversational text
+- Designed a hybrid NLP approach that combines transformer-based contextual representations with bidirectional sequence modeling.
+- Defined a prediction workflow for both individual text inputs and CSV batch analysis.
+- Documented the project goals and intended evaluation dataset. The repository does not include model weights or evaluation results, so no accuracy claim is made here.
 
-## 📎 Project Links
-
-- GitHub: https://github.com/kallaguntabalaji12
-- LinkedIn: https://www.linkedin.com/in/balajikallagunta4425/
-- Project ZIP (Google Drive): https://drive.google.com/drive/folders/19Lum3trtvb9tdWr-A1zM2Ie2Jzs_5fRe?usp=sharing
-
-## 🎯 Objectives
-
-- Build a context-aware sentiment classification model
-- Extract rich contextual embeddings using RoBERTa
-- Capture sequential dependencies using BiLSTM
-- Classify text into sentiment labels with confidence scores
-- Provide an interactive dashboard for predictions
-
-## 🧠 Model Architecture
-
-The hybrid architecture integrates the following components:
-
-1. RoBERTa Tokenizer
-   - Converts input text into tokens and attention masks
-2. RoBERTa Encoder
-   - Produces contextual embeddings of size 768
-3. BiLSTM Layer
-   - Captures both past and future context in text sequences
-4. Dropout Layer
-   - Reduces overfitting during training
-5. Fully Connected Layer
-   - Maps learned features to sentiment classes
-6. Softmax Output
-   - Generates probability scores for each class
-
-## 📊 Supported Datasets
-
-This application supports the following dataset:
-
-- Stanford SST-2 Dataset
-  - Positive
-  - Negative
-  - Neutral
-
-## ⚙️ Technologies Used
+## Technology
 
 - Python
 - PyTorch
-- Hugging Face Transformers
-- RoBERTa
-- BiLSTM
+- Hugging Face Transformers (RoBERTa)
 - Streamlit
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
+- NumPy, pandas, and scikit-learn
 
-## ✨ Key Features
+## Source and Demo Materials
 
-- Context-aware sentiment classification
-- Hybrid RoBERTa + BiLSTM model
-- Single text prediction
-- Batch CSV prediction
-- Confidence score and probability distribution
-- Interactive Streamlit dashboard
-- Model evaluation and performance metrics
+The GitHub repository currently contains this project README rather than the application source, dependency manifest, or model weights. Therefore, installation and run commands cannot be verified from this repository.
 
-## 🚀 Installation
+- [Project archive and materials](https://drive.google.com/drive/folders/19Lum3trtvb9tdWr-A1zM2Ie2Jzs_5fRe?usp=sharing)
+- [GitHub repository](https://github.com/kallaguntabalaji12/Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM)
 
-Clone the repository:
+## Intended Use Cases
 
-```bash
-git clone https://github.com/kallaguntabalaji12/Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM
-cd Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM
-```
+- Review and feedback analysis
+- Social media text exploration
+- Batch sentiment classification experiments
+- Demonstrations of transformer and recurrent-model integration
 
-Install dependencies:
+## Author
 
-```bash
-pip install -r requirements.txt
-```
-
-Run the app:
-
-```bash
-streamlit run app.py
-```
-
-## 🧪 Expected Output
-
-The application predicts the sentiment of the input text and displays:
-
-- Predicted sentiment label
-- Prediction confidence
-- Probability distribution across classes
-
-Example:
-
-- Positive / Negative / Neutral
-- Confidence score in percentage
-- Sentiment probabilities
-
-## 🗂️ Project Structure
-
-```text
-Context-Aware-Sentiment-Analysis-Using-RoBERTa-and-BiLSTM/
-├── app.py
-├── model.py
-├── train.py
-├── utils.py
-├── requirements.txt
-├── README.md
-├── data/
-└── results/
-```
-
-> Note: The exact project structure may vary depending on the final repository version.
-
-## 🏆 Academic / Research Context
-
-- Project Title: Context-Aware Sentiment Analysis Using RoBERTa and BiLSTM
-- Domain: Natural Language Processing (NLP)
-- Area: Deep Learning and Sentiment Classification
-- Application: Text and review sentiment analysis
-
-## 📌 Summary
-
-This repository demonstrates how combining transformer-based contextual embeddings with recurrent sequence models can improve sentiment classification accuracy. It is a practical and research-oriented project that bridges modern NLP methods with a user-friendly interactive application.
-
-## 🙋‍♂️ Author
-
-Balaji Kallagunta
-
-Connect with me on LinkedIn: https://www.linkedin.com/in/balajikallagunta4425/
-
----
-
-If you want, I can also make this README even more premium by adding:
-
-- a custom project banner image
-- a screenshot section
-- a better architecture diagram
-- a polished "How it works" flowchart
-- a GitHub badges section for downloads and stars
+[Balaji Kallagunta](https://github.com/kallaguntabalaji12) · [LinkedIn](https://www.linkedin.com/in/balajikallagunta4425/)
